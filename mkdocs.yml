@@ -1,0 +1,54 @@
+site_name: Estudo de C — Guia Prático
+site_description: Conceitos avançados de C com exemplos comentados
+site_author: estudo-livro-c
+docs_dir: .
+exclude_docs: |
+  *.c
+  *.out
+  lib/
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Modo escuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - toc.integrate
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - attr_list
+  - md_in_html
+
+nav:
+  - Início: README-indice.md
+  - Ponteiros: README-ponteiros.md
+  - Memória (malloc/free): README-memoria.md
+  - Stack vs Heap: README-stack-heap.md
+  - Structs na Memória: README-structs.md
+  - Performance: README-performance.md
+  - Código Seguro: README-codigo-seguro.md
+  - Bibliotecas: README-libs.md
